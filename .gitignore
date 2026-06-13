@@ -1,0 +1,4 @@
+dataset/
+myenv/
+*.pth
+__pycache__/
