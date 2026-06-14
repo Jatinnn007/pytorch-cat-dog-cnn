@@ -186,5 +186,3 @@ dataset/
 ```
 
 The dataset is not included in this repository due to its size.
-
-## 👨‍💻 Author
